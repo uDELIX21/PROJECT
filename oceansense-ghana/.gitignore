@@ -1,0 +1,35 @@
+# Secrets & local environment — never commit
+.env
+.env.*
+!.env.example
+.secret_key
+*.secret*
+*.pem
+*.key
+
+# Runtime data (private database records, uploads, backups)
+data/
+*.db
+*.db-wal
+*.db-shm
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Node
+node_modules/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs & temp
+*.log
+tmp/
